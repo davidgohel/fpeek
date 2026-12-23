@@ -62,7 +62,7 @@ peek_iconv(la_cigale, from = "ISO-8859-1", to = "UTF-8")
 newfile <- tempfile()
 peek_iconv(la_cigale, from = "ISO-8859-1", to = "UTF-8",
   newfile = newfile)
-#> [1] "/tmp/RtmpxeAdTX/file19bb6d77c60c"
+#> [1] "/tmp/RtmpzTCSFN/file193376426819"
 peek_head(newfile, n = 10)
 #> La Cigale et la Fourmi
 #> 
