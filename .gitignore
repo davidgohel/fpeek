@@ -8,3 +8,5 @@ src/*.so
 src/*.dll
 docs
 .positai
+tests/testthat/_problems/
+tests/testthat/testthat-problems.rds
